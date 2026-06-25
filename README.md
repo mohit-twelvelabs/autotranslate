@@ -7,6 +7,13 @@ Videos Transcription and Translation with Faster Whisper and ChatGPT
 
 This Notebook will guide you through the transcription and translation of video using [Faster Whisper](https://github.com/SYSTRAN/faster-whisper) and ChatGPT. You'll be able to explore most inference parameters or use the Notebook as-is to store the transcript, translation and video audio in your Google Drive.
 
+## Transcription backends
+
+* [x] [Faster Whisper](https://github.com/SYSTRAN/faster-whisper) (default, runs locally on GPU)
+* [x] [TwelveLabs Pegasus](https://twelvelabs.io) (optional, runs server-side, no GPU needed)
+
+The default transcription path uses Faster Whisper. There is also an **opt-in** cell that transcribes with TwelveLabs Pegasus, a video-understanding model that *watches* the video rather than only listening to the audio — useful for on-screen text, speaker context and noisy audio, and it requires no local GPU. Tick `use_twelvelabs` in that cell to use it; leave it unchecked to keep Whisper. Both paths feed the same merge/translate steps. Grab a free API key at [twelvelabs.io](https://twelvelabs.io) (generous free tier).
+
 ## Supported/Tested Platforms 
 
 * [x] Windows 11 Pro/RTX3060
